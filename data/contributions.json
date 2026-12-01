@@ -2,7 +2,7 @@
   "username": "abhinavrathee",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "total_contributions": 483,
   "active_days": 71,
@@ -1912,6 +1912,11 @@
     },
     {
       "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
