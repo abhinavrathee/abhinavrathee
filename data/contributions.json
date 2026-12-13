@@ -1,8 +1,8 @@
 {
   "username": "abhinavrathee",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-13"
+    "start": "2025-12-14",
+    "end": "2026-12-14"
   },
   "total_contributions": 483,
   "active_days": 71,
@@ -76,41 +76,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1933,6 +1898,11 @@
     },
     {
       "date": "2026-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
       "count": 0,
       "level": 0
     }
